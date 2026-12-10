@@ -29,8 +29,10 @@
   <img src="https://github-stats-extended.vercel.app/api/pin/?username=mateusraffaelli&repo=POO-ADS&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github-readme-stats.vercel.app/api/pin/?username=mateusraffaelli&repo=banco-de-dados-mercado&theme=tokyonight&hide_border=true"> <img src="https://github-stats-extended.vercel.app/api/pin/?username=mateusraffaelli&repo=banco-de-dados-mercado&theme=tokyonight&hide_border=true">
+<a href="https://github.com/mateusraffaelli/banco-de-dados-mercado"> 
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=mateusraffaelli&repo=banco-de-dados-mercado&theme=tokyonight&hide_border=true">
 </a>
+
 <a href="https://github.com/mateusraffaelli/ESD-ADS">
   <img src="https://github-stats-extended.vercel.app/api/pin/?username=mateusraffaelli&repo=ESD-ADS&theme=tokyonight&hide_border=true" />
 </a>
