@@ -16,39 +16,56 @@
 <p>
   <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,mysql,mongodb,docker,git" />
 </p>
+<br>
 
-###
-
-<h2 align="left">🌐 Socials:</h2>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/mateus-raffaelli" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.youtube.com/@mateusraffaelli" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  </a>
-  <a href="https://www.instagram.com/mateus.raffaelli/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-  <a href="mailto:contato@mateusraffaellic@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-</div>
-
-###
-
-<h2 align="left">📊 GitHub Stats:</h2>
-
-###
+## 📌 Featured Projects
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mateusraffaelli&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mateusraffaelli&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mateusraffaelli&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
+
+<a href="https://github.com/mateusraffaelli/que-time-e-esse">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=mateusraffaelli&repo=que-time-e-esse&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/mateusraffaelli/POO-ADS">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=mateusraffaelli&repo=POO-ADS&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github-readme-stats.vercel.app/api/pin/?username=mateusraffaelli&repo=banco-de-dados-mercado&theme=tokyonight&hide_border=true"> <img src="https://github-stats-extended.vercel.app/api/pin/?username=mateusraffaelli&repo=banco-de-dados-mercado&theme=tokyonight&hide_border=true">
+</a>
+<a href="https://github.com/mateusraffaelli/ESD-ADS">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=mateusraffaelli&repo=ESD-ADS&theme=tokyonight&hide_border=true" />
+</a>
+
+
 </div>
 
-###
+- ⚽ **[que-time-e-esse](https://github.com/mateusraffaelli/que-time-e-esse)** — Front-end guessing game: can you name the team?
+- ☕ **[OOP](https://github.com/mateusraffaelli/POO-ADS)** — Object-Oriented Programming exercises and projects in Java
+- 🗄️ **[banco-de-dados-mercado](https://github.com/mateusraffaelli/banco-de-dados-mercado)** — Relational SQLite database for supermarket management
+- 🎲 **[DS](https://github.com/mateusraffaelli/ESD-ADS)** — Data Structures exercises and projects in Java
+<br>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=mateusraffaelli&rank_icon=github&show_icons=true&include_all_commits=true&theme=nightowl&hide_border=true" width="48%"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=mateusraffaelli&layout=donut&langs_count=4&theme=nightowl&hide_border=true" width="40%"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=mateusraffaelli&theme=nightowl&hide_border=true" width="60%"/>
+
+</div>
+
+## 📫 Contact
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-raffaelli/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateusraffaellic@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mateusraffaelli)
+
+<br/>
+
+</div>
 
